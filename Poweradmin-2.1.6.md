@@ -6,7 +6,7 @@ This is primarily a bugfix release. Below is a summary of changes.
 
 Features:
 * implemented possibility to add PTR-records automatically for newly created A and AAAA records
-* added MDB2 to PDO wrapper (experimental), thanks to Aldo Gonzalez ( http://www.totalaldo.com/blog/?p=186)
+* added MDB2 to PDO wrapper (experimental), thanks to Aldo Gonzalez
 * added ability to select DB layer (db_layer option in configuration file)
 * implemented bulk registration of zones
 * implemented storing of user passwords in salted md5 hash format (password_encryption option)
