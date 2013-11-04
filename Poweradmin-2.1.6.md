@@ -2,7 +2,26 @@ Poweradmin 2.1.6 has just been released. It is available for download from [GitH
 
 ### Changes since 2.1.5
 
-This is primarily a bugfix release. You can find a summary of changes here?.
+This is primarily a bugfix release. Below is a summary of changes.
+
+Features:
+* implemented possibility to add PTR-records automatically for newly created A and AAAA records
+* added MDB2 to PDO wrapper (experimental), thanks to Aldo Gonzalez ( http://www.totalaldo.com/blog/?p=186)
+* added ability to select DB layer (db_layer option in configuration file)
+* implemented bulk registration of zones
+* implemented storing of user passwords in salted md5 hash format (password_encryption option)
+* added experimental support of SQLite and Oracle backends
+* implemented logging of authentication attempts to syslog (syslog_use option)
+* imported simplified Chinese, Czech and Turkish translations
+
+Bug-fixes:
+* various fixes and improvements in installer
+* added protection from XSS attacks
+* updated top level domain list
+* resolved sorting issue in search results screen and domain list
+* fixed dynamic_update script, added support for another global ip lookup service
+* various fixes to better support of PostgreSQL
+* updated Japanese, Dutch and Russian translations
 
 ### Upgrading
 
