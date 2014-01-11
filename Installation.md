@@ -21,7 +21,7 @@ Using the installer is the recommended way of installing Poweradmin.
 * Before actually installing Poweradmin, create a backup of your current PowerDNS database. The installer also expects you to have never ran Poweradmin before, or that you want to overwrite the Poweradmin part of the database. If you have had Poweradmin running before, any data in the following tables will be destroyed: perm_items, perm_templ, perm_templ_items, users and zones. This installer will, of course, not touch the data in the PowerDNS tables of the database. However, it is recommended that you create a backup of your database before proceeding. Better safe than sorry.
 * After you have [downloaded](http://www.poweradmin.org/download.html) the Poweradmin package from the website, unpack it in the web directory you want it run it from. 
 * Point your browser to the install directory, e.g. http://example.net/poweradmin/install, and follow the instructions on the screen.
-* Finaly, remove the _install/_ directory from the Poweradmin directory.
+* Finally, remove the _install/_ directory from the Poweradmin directory.
 * Point your browser to http://example.net/poweradmin/ and login using the username "admin" and the password you have provided during the installation process.
 
 ### Installation steps (manually)
@@ -33,13 +33,13 @@ Doing a manual installation is not recommended.
 * Add a SQL user for the PowerDNS database that is granted SELECT, INSERT, DELETE, UPDATE and CREATE actions.
 * Import the Poweradmin database structure into the PowerDNS database. The database structure is available in the [sql/ directory](https://github.com/poweradmin/poweradmin/tree/master/sql).
 * Create a configuration. Copy "inc/config-me.inc.php" to "inc/config.inc.php" and provide all required values.
-* Remove the "install/" directory from the Poweradmin direcory.
+* Remove the "install/" directory from the Poweradmin directory.
 * Point your browser to the web interface. You should be able to login using the username "admin" and password "admin".
 * First thing to do is to change the password of the user "admin".
 
 ### Upgrading
 
-If you are upgrading from an older version, make sure you read the release notes for the version you want to upgrade to (and any intermediate version). If you don't, you will possibly end up with a non-working Poweradmin - though it unlikely data has been crippled.
+If you are upgrading from an older version, make sure you read the release notes for the version you want to upgrade to (and any intermediate version). If you don't, you will possibly end up with a nonworking Poweradmin - though it unlikely data has been crippled.
 
 Release notes with release specific changes:
 
