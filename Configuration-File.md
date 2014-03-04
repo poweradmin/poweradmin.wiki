@@ -36,4 +36,11 @@ syslog_use | false | Enable (true) or disable (false) logging of authentication 
 syslog_ident | poweradmin | Specifies program name which is added to syslog message | 2.1.6
 syslog_facility | LOG_USER | Specifies what  type of program is logging the message | 2.1.6
 pdnssec_use | false | Enable (true) or disable (false) PowerDNSSEC support | 2.1.7
-pdnssec_command | /usr/bin/pdnssec | Full path to pdnssec utility | 2.1.7 | 
+pdnssec_command | /usr/bin/pdnssec | Full path to pdnssec utility | 2.1.7
+ldap_use | false | Authenticate against directory service (LDAP/Active Directory) | 2.1.7
+ldap_debug | false | | 2.1.7
+ldap_uri | ldap://domaincontroller.example.com | | 2.1.7
+ldap_basedn | OU=Users,DC=example,DC=com | | 2.1.7
+ldap_binddn | GROUP\lookupuser | | 2.1.7
+ldap_bindpw | some_password | | 2.1.7
+ldap_user_attribute | sAMAccountName | | 2.1.7
