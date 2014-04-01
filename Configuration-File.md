@@ -44,3 +44,4 @@ ldap_basedn | OU=Users,DC=example,DC=com | The top level of the LDAP directory t
 ldap_binddn | GROUP\lookupuser | LDAP user | 2.1.7
 ldap_bindpw | some_password | password for LDAP user | 2.1.7
 ldap_user_attribute | sAMAccountName | username attribute used in LDAP search filter | 2.1.7
+ldap_proto | 3 | LDAP protocol version | 2.1.7
