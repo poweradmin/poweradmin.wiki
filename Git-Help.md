@@ -8,7 +8,7 @@ git commit -a
 git push
 ```
 
-###  Revert merge changes
+###  Revert changes
 ```
 git reset --hard HEAD
 ```
