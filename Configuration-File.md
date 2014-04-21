@@ -27,7 +27,7 @@ $dns_hostmaster | no default | The default emailaddress to use for the RP in the
 $dns_ns1 | no default | The default primary nameserver. | 	
 $dns_ns2 | no default | The default secondary nameserver. |  	
 $dns_ttl | 86400 | The default TTL for records (in seconds of course). | 	
-$dns_fancy | false | Enable  fancy records (true) or not (false). | 
+$dns_fancy | false | Enable  fancy records (true) or not (false). | As of PowerDNS Authoritative Server 3.0, fancy records are no longer supported!
 $dns_strict_tld_check | true | If enabled (true), allow  official TLD's only. | 
 $dns_top_level_tld_check | false | Don't allow to create top level TLDs | 2.1.7
 $timezone | UTC | Set timezone (for php 5.1.0+).  List of supported timezones. | 
