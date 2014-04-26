@@ -5,18 +5,17 @@ There is requirement for external dnssec utility which by default is /usr/bin/pd
 
 ### External Links
 Core specifications:
-[RFC 4033](http://tools.ietf.org/html/rfc4033) DNS Security Introduction and Requirements (DNSSEC-bis)
-
-[RFC 4034](http://tools.ietf.org/html/rfc4034) Resource Records for the DNS Security Extensions (DNSSEC-bis)
-[RFC 4035](http://tools.ietf.org/html/rfc4035) Protocol Modifications for the DNS Security Extensions (DNSSEC-bis)
+* [RFC 4033](http://tools.ietf.org/html/rfc4033) DNS Security Introduction and Requirements (DNSSEC-bis)
+* [RFC 4034](http://tools.ietf.org/html/rfc4034) Resource Records for the DNS Security Extensions (DNSSEC-bis)
+* [RFC 4035](http://tools.ietf.org/html/rfc4035) Protocol Modifications for the DNS Security Extensions (DNSSEC-bis)
 
 Usage:
-[RFC 4398](http://tools.ietf.org/html/rfc4398) Storing Certificates in the Domain Name System (DNS)
-[RFC 4470](http://tools.ietf.org/html/rfc4470) Minimally Covering NSEC Records and DNSSEC On-line Signing
-[RFC 4509](http://tools.ietf.org/html/rfc4509) Use of SHA-256 in DNSSEC Delegation Signer (DS) Resource Records (RRs)
-[RFC 5155](http://tools.ietf.org/html/rfc5155) DNSSEC Hashed Authenticated Denial of Existence
-[RFC 6781](http://tools.ietf.org/html/rfc6781) DNSSEC Operational Practices, Version 2
+* [RFC 4398](http://tools.ietf.org/html/rfc4398) Storing Certificates in the Domain Name System (DNS)
+* [RFC 4470](http://tools.ietf.org/html/rfc4470) Minimally Covering NSEC Records and DNSSEC On-line Signing
+* [RFC 4509](http://tools.ietf.org/html/rfc4509) Use of SHA-256 in DNSSEC Delegation Signer (DS) Resource Records (RRs)
+* [RFC 5155](http://tools.ietf.org/html/rfc5155) DNSSEC Hashed Authenticated Denial of Existence
+* [RFC 6781](http://tools.ietf.org/html/rfc6781) DNSSEC Operational Practices, Version 2
 
 Other:
-[RFC 2535](http://tools.ietf.org/html/rfc2535) Domain Name System Security Extensions
-[RFC 3833](http://tools.ietf.org/html/rfc3833) A Threat Analysis of the Domain Name System
+* [RFC 2535](http://tools.ietf.org/html/rfc2535) Domain Name System Security Extensions
+* [RFC 3833](http://tools.ietf.org/html/rfc3833) A Threat Analysis of the Domain Name System
