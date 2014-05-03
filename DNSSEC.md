@@ -1,5 +1,5 @@
 ### Current support
-**Note: ** There's no real support in Poweradmin for DNSSEC record signing, key management and rollover.
+**Note:** There's no real support in Poweradmin for DNSSEC record signing, key management and rollover.
 
 2.1.7 unreleased version can only calculate the 'ordername' and 'auth' fields for a zone to comply with DNSSEC settings (zone rectification).
 
