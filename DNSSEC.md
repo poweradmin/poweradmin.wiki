@@ -4,7 +4,7 @@
 2.1.7 unreleased version can only calculate the 'ordername' and 'auth' fields for a zone to comply with DNSSEC settings (zone rectification).
 
 To enable it set $pdnssec_use=true in your configuration file (inc/config.ing.php).
-There is requirement for external dnssec utility which path ($pdnssec_command) by default is /usr/bin/pdnssec.
+There is requirement for external [dnssec](http://doc.powerdns.com/html/pdnssec.html) utility which path ($pdnssec_command) by default is /usr/bin/pdnssec.
 
 ### Related RFCs
 Core specifications:
