@@ -3,7 +3,7 @@
 To enable it set $pdnssec_use=true in your configuration file (inc/config.ing.php).
 There is requirement for external dnssec utility which by default is /usr/bin/pdnssec.
 
-### External Links
+### Related RFCs
 Core specifications:
 * [RFC 4033](http://tools.ietf.org/html/rfc4033) DNS Security Introduction and Requirements (DNSSEC-bis)
 * [RFC 4034](http://tools.ietf.org/html/rfc4034) Resource Records for the DNS Security Extensions (DNSSEC-bis)
@@ -19,3 +19,6 @@ Usage:
 Other:
 * [RFC 2535](http://tools.ietf.org/html/rfc2535) Domain Name System Security Extensions
 * [RFC 3833](http://tools.ietf.org/html/rfc3833) A Threat Analysis of the Domain Name System
+
+### Links
+* [Microsoft TechNet: Overview of DNSSEC](http://technet.microsoft.com/en-us/library/jj200221.aspx)
