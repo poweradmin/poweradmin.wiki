@@ -1,7 +1,10 @@
 ### Current support
-2.1.7 unreleased version has initial (experimental) support for DNSSEC.
+**Note: ** There's no real support in Poweradmin for DNSSEC record signing, key management and rollover.
+
+2.1.7 unreleased version can only calculate the 'ordername' and 'auth' fields for a zone to comply with DNSSEC settings (zone rectification).
+
 To enable it set $pdnssec_use=true in your configuration file (inc/config.ing.php).
-There is requirement for external dnssec utility which by default is /usr/bin/pdnssec.
+There is requirement for external dnssec utility which path ($pdnssec_command) by default is /usr/bin/pdnssec.
 
 ### Related RFCs
 Core specifications:
