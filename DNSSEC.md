@@ -6,6 +6,8 @@
 To enable it set $pdnssec_use=true in your configuration file (inc/config.ing.php).
 There is requirement for external [dnssec](http://doc.powerdns.com/html/pdnssec.html) utility which path ($pdnssec_command) by default is /usr/bin/pdnssec.
 
+Note: recommend version of PowerDNS for DNSSEC > 3.3.1
+
 ### Related RFCs
 Core specifications:
 * [RFC 4033](http://tools.ietf.org/html/rfc4033) DNS Security Introduction and Requirements (DNSSEC-bis)
