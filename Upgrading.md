@@ -4,11 +4,11 @@ If you are upgrading from an older version, make sure you read the release notes
 
 Release notes with release specific changes:
 
-* 2.0.0 release notes
-* 2.1.0 release notes
-* 2.1.1 release notes
-* 2.1.2 release notes
-* 2.1.3 release notes
-* 2.1.4 release notes
-* 2.1.5 release notes
-* [2.1.6 release notes](https://github.com/poweradmin/poweradmin/wiki/Poweradmin-2.1.6)
+* [2.0.0](2.0.0)
+* [2.1.0](2.1.0)
+* [2.1.1](2.1.1)
+* [2.1.2](2.1.2)
+* [2.1.3](2.1.3)
+* [2.1.4](2.1.4)
+* [2.1.5](2.1.5)
+* [2.1.6](2.1.6)
