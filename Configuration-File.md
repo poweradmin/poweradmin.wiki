@@ -6,6 +6,8 @@ With any new installation the file "inc/config-me.inc.php" is distributed. You s
 
 The following configuration variables are available:
 
+**Database settings**
+
 Variable | Default value | Description | Added in version
 ---------|---------------|-------------|-----------------
 $db_host  | no default | The host to connect to for access to the database. |
@@ -15,6 +17,11 @@ $db_name | no default | The name of the database of PowerDNS. |
 $db_type | no default | The type of the database of PowerDNS. Poweradmin currently has support for 'mysql', 'mysqli', 'pgsql' and 'sqlite'. | mysqli - 2.1.5, sqlite (only 2.x) - 2.1.6
 $db_file | no default | Used only for SQLite, provide full path to database file | 2.1.6
 $db_debug | false | Show all executed SQL queries (if true) | 2.1.6
+
+**Other settings**
+
+Variable | Default value | Description | Added in version
+---------|---------------|-------------|-----------------
 $crypto_key | p0w3r4dm1n | The key used for session data encryption | 2.1.5, renamed to $session_key in 2.1.6
 $password_encryption | "md5" | The type of encryption used for keeping user passwords in database. Other possible value - md5salt, which is compatible with WHMCS. | 2.1.6
 $iface_lang | en_EN | The language for the interface. Currently 'en_EN', 'de_DE', 'ja_JA', 'nl_NL', 'pl_PL' and 'ru_RU' are supported. |
@@ -33,11 +40,25 @@ $dns_top_level_tld_check | false | Don't allow to create top level TLDs | 2.1.7
 $dns_third_level_check | false | Don't allow to create third level domains | 2.1.7
 $timezone | UTC | Set timezone (for php 5.1.0+).  List of supported timezones. | 
 $session_key | p0w3r4dm1n | The key used for session data encryption | 2.1.6
+
+**Logging**
+Variable | Default value | Description | Added in version
+---------|---------------|-------------|-----------------
 $syslog_use | false | Enable (true) or disable (false) logging of authentication attempts to syslog | 2.1.6
 $syslog_ident | poweradmin | Specifies program name which is added to syslog message | 2.1.6
 $syslog_facility | LOG_USER | Specifies what  type of program is logging the message | 2.1.6
+
+**DNSSEC**
+
+Variable | Default value | Description | Added in version
+---------|---------------|-------------|-----------------
 $pdnssec_use | false | Enable (true) or disable (false) DNSSEC support | 2.1.7
 $pdnssec_command | /usr/bin/pdnssec | Full path to pdnssec utility | 2.1.7
+
+**LDAP settings**
+
+Variable | Default value | Description | Added in version
+---------|---------------|-------------|-----------------
 $ldap_use | false | Authenticate against directory service (LDAP/Active Directory) | 2.1.7
 $ldap_debug | false | Enable debug for LDAP connection | 2.1.7
 $ldap_uri | ldap://domaincontroller.example.com | LDAP URI | 2.1.7
