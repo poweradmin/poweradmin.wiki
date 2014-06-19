@@ -2,7 +2,7 @@
 
 **Welcome to the Poweradmin wiki!**
 
-### Development of Poweradmin
+### Development
 
 TBD
 
