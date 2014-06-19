@@ -27,6 +27,7 @@ $password_encryption | "md5" | The type of encryption used for keeping user pass
 $session_key | p0w3r4dm1n | The key used for session data encryption | 2.1.6
 
 **Interface settings**
+
 Variable | Default value | Description | Added in version
 ---------|---------------|-------------|-----------------
 $iface_lang | en_EN | The language for the interface. Currently 'en_EN', 'de_DE', 'ja_JA', 'nl_NL', 'pl_PL' and 'ru_RU' are supported. |
