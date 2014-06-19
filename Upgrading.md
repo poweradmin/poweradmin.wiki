@@ -4,6 +4,8 @@ If you are upgrading from an older version, make sure you read the release notes
 
 Release notes with release specific changes:
 
+### Upgrading from 2.1.4
+
 * [2.1.6](2.1.6#updating-instructions-for-215)
 * [2.1.5](2.1.5#upgrading-from-214)
 
@@ -30,6 +32,6 @@ Two tables were added to the database between 2.1.3 and 2.1.4, those need to be 
     PRIMARY KEY (id)
     );
 
-Other than that, this release doesn't introduce any new functionality and upgrading from the 2.1.x releases shouldn't take anything more than just unpacking the files from the tarball and removing the install/ directory.
+Upgrading from the 2.1.x releases shouldn't take anything more than just unpacking the files from the tarball and removing the install/ directory.
 
 Of course, it doesn't hurt to make a backup of your PowerDNS database and the configuration file in inc/config.inc.php first.
