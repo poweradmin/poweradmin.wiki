@@ -37,3 +37,15 @@ CREATE TABLE zone_templ_records (
 Upgrading from the 2.1.x releases shouldn't take anything more than just unpacking the files from the tarball and removing the install/ directory.
 
 Of course, it doesn't hurt to make a backup of your PowerDNS database and the configuration file in inc/config.inc.php first.
+
+### Upgrading from 2.0.0
+
+If you are upgrading from Poweradmin version 2.0.0, there is one change you should be aware of right away: the configuration file.
+
+In 2.1.0 the configuration file setup has changed. Instead of providing a single file that you should rename and edit to get Poweradmin running, you should copy the configuration file "inc/config-me.inc.php" to "inc/config.inc.php" and edit the latter. Because of this change, we will be able to add new features and configuration settings, provide you with a decent default and possibility to overide this decent default without immediately breaking your setup if you are upgrading. See the documentation for more details.
+
+Apart from this, there are no changes that you should know beforehand.
+
+### Upgrading from older versions
+
+TBD
