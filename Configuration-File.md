@@ -18,18 +18,29 @@ $db_type | no default | The type of the database of PowerDNS. Poweradmin current
 $db_file | no default | Used only for SQLite, provide full path to database file | 2.1.6
 $db_debug | false | Show all executed SQL queries (if true) | 2.1.6
 
-**Other settings**
+**Security settings**
 
 Variable | Default value | Description | Added in version
 ---------|---------------|-------------|-----------------
 $crypto_key | p0w3r4dm1n | The key used for session data encryption | 2.1.5, renamed to $session_key in 2.1.6
 $password_encryption | "md5" | The type of encryption used for keeping user passwords in database. Other possible value - md5salt, which is compatible with WHMCS. | 2.1.6
+$session_key | p0w3r4dm1n | The key used for session data encryption | 2.1.6
+
+**Interface settings**
+Variable | Default value | Description | Added in version
+---------|---------------|-------------|-----------------
 $iface_lang | en_EN | The language for the interface. Currently 'en_EN', 'de_DE', 'ja_JA', 'nl_NL', 'pl_PL' and 'ru_RU' are supported. |
 $iface_style | example | The CSS template to use as skin of web interface. See "style/" directory. | 	
 $iface_rowamount | 50 | The maximum number of rows that should be shown (usefull if you have a large number of zones or records). | 
 $iface_expire | 1800 | Session time-out in seconds. After this timeout, you are automagically logged out. | 	
 $iface_zonelist_serial | false | Enable (true) or disable (false) display of zone's serial in the zone listing. |
 $iface_title | Poweradmin | The title which is showed in header | 2.1.5
+$timezone | UTC | Set timezone (for php 5.1.0+).  List of supported timezones. | 
+
+**DNS settings**
+
+Variable | Default value | Description | Added in version
+---------|---------------|-------------|-----------------
 $dns_hostmaster | no default | The default emailaddress to use for the RP in the SOA record. For example: 'hostmaster.example.net'. |
 $dns_ns1 | no default | The default primary nameserver. | 	
 $dns_ns2 | no default | The default secondary nameserver. |  	
@@ -38,8 +49,6 @@ $dns_fancy | false | Enable  fancy records (true) or not (false). | As of PowerD
 $dns_strict_tld_check | true | If enabled (true), allow  official TLD's only. | 
 $dns_top_level_tld_check | false | Don't allow to create top level TLDs | 2.1.7
 $dns_third_level_check | false | Don't allow to create third level domains | 2.1.7
-$timezone | UTC | Set timezone (for php 5.1.0+).  List of supported timezones. | 
-$session_key | p0w3r4dm1n | The key used for session data encryption | 2.1.6
 
 **Logging**
 
