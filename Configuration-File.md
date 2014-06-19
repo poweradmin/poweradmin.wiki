@@ -42,6 +42,7 @@ $timezone | UTC | Set timezone (for php 5.1.0+).  List of supported timezones. |
 $session_key | p0w3r4dm1n | The key used for session data encryption | 2.1.6
 
 **Logging**
+
 Variable | Default value | Description | Added in version
 ---------|---------------|-------------|-----------------
 $syslog_use | false | Enable (true) or disable (false) logging of authentication attempts to syslog | 2.1.6
