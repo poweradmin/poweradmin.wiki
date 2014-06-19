@@ -13,24 +13,26 @@ Release notes with release specific changes:
 
 Two tables were added to the database between 2.1.3 and 2.1.4, those need to be created manually when upgrading. An example in MySQL is:
 
-    CREATE TABLE zone_templ (
-    id int(11) NOT NULL auto_increment,
-    name varchar(128) NOT NULL,
-    descr varchar(1024) NOT NULL,
-    owner int(11) NOT NULL,
-    PRIMARY KEY (id)
-    );
+```sql
+CREATE TABLE zone_templ (
+  id int(11) NOT NULL auto_increment,
+  name varchar(128) NOT NULL,
+  descr varchar(1024) NOT NULL,
+  owner int(11) NOT NULL,
+  PRIMARY KEY (id)
+);
 
-    CREATE TABLE zone_templ_records (
-    id int(11) NOT NULL auto_increment,
-    zone_templ_id int(11) NOT NULL,
-    name varchar(255) NOT NULL,
-    type varchar(6) NOT NULL,
-    content varchar(255) NOT NULL,
-    ttl int(11) NOT NULL,
-    prio int(11) NOT NULL,
-    PRIMARY KEY (id)
-    );
+CREATE TABLE zone_templ_records (
+  id int(11) NOT NULL auto_increment,
+  zone_templ_id int(11) NOT NULL,
+  name varchar(255) NOT NULL,
+  type varchar(6) NOT NULL,
+  content varchar(255) NOT NULL,
+  ttl int(11) NOT NULL,
+  prio int(11) NOT NULL,
+  PRIMARY KEY (id)
+);
+```
 
 Upgrading from the 2.1.x releases shouldn't take anything more than just unpacking the files from the tarball and removing the install/ directory.
 
