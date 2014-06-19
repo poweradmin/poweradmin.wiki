@@ -8,7 +8,7 @@ TBD
 
 ### Current release
 
-#### 2.1.6
+[[2.1.6]]
 
 ### Past Releases
 
@@ -16,4 +16,4 @@ TBD
 
 ### Testing
 
-TBD
+[poweradmin-tests](https://github.com/poweradmin/poweradmin-tests)
