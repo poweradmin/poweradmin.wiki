@@ -4,14 +4,14 @@
 
 ### Development
 
-* [[2.1.7]]
+* [[2.1.8]]
 
 ### Current release
 
-* [[2.1.6]]
+* [[2.1.7]]
 
 ### Past Releases
-
+* [[2.1.6]]
 * [[2.1.5]]
 
 ### Testing
