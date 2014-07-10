@@ -1,5 +1,3 @@
-### InnoDB Migration
-
 These are basic instructions on how to convert your poweradmin database to InnoDB.
 
 This is intended to get you started. If you don't know how to change your MySQL Configuration or don't have basic understanding on how MySQL works you should look for help.
