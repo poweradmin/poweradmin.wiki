@@ -9,7 +9,7 @@ Poweradmin has these requirements:
 * [PowerDNS](http://www.powerdns.com), versions 2.1 through 2.9.20 have been reported to work, version 2.9.20 has been tested, newer version should work, older versions probably as well.
 * [MySQL](http://www.mysql.com) or [PostgreSQL](http://www.pgsql.com). Several versions of both MySQL 4 and 5 have been reported to work, 5.0.32 has been tested.
 * A webserver. [Apache](http://www.apache.org) 2.2.3 has been tested.
-* [PHP](http://www.php.net). At least version 4.2.1. Version 5.2.0 has been tested, other version have been reported to work as well. It needs the mysql or pgsql extension.
+* [PHP](http://www.php.net). At least version 5.2.0. It needs the mysql or pgsql extension.
 * [session](http://php.net/manual/en/book.session.php), [gettext](http://php.net/manual/en/book.gettext.php), [mcrypt](http://php.net/manual/en/book.mcrypt.php) PHP modules.
 * [PEAR](http://pear.php.net) and its packages [PEAR::MDB2](http://pear.php.net/package/MDB2) (2.4.1 has been tested) and [PEAR::MDB2_Driver_mysql](http://pear.php.net/package/MDB2_Driver_mysql/) (version 1.4.0 has been tested) or [PEAR::MDB2_Driver_pgsql](http://pear.php.net/package/MDB2_Driver_pgsql/).
 * [GNU gettext](http://www.gnu.org/software/gettext/) should be installed. Version 0.16.1 has been tested.
