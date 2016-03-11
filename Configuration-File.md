@@ -15,6 +15,7 @@ $db_user  | no default | The username to use to access the database. |
 $db_pass | no default | The password to use to access the database. |	
 $db_name | no default | The name of the database of PowerDNS. |
 $db_type | no default | The type of the database of PowerDNS. Poweradmin currently has support for 'mysql', 'mysqli', 'pgsql' and 'sqlite'. | mysqli - 2.1.5, sqlite (only 2.x) - 2.1.6
+$db_charset | no default | The charset set which is used for communication with database (for example - 'utf8' for MySQL) | 2.1.8
 $db_file | no default | Used only for SQLite, provide full path to database file | 2.1.6
 $db_debug | false | Show all executed SQL queries (if true) | 2.1.6
 $db_layer | PDO | DB access layer. Possible values MDB2 or PDO | Introduced in 2.1.6, removed in 2.1.8
