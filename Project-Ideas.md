@@ -1,3 +1,11 @@
+## UI
+* Use Twitter Bootstrap or other framework
+* Only important DNS record types should be selectable
+
+## Core
+* Usage of PowerDNS Rest-API
+* DNSSEC via API and not system/exec call
+
 ## Database
 * Add support of charset and collation selection for other database (currently implemented only for MySQL)
 _Implemented possibility to select charset for mysql/pgsql at installation-process_
