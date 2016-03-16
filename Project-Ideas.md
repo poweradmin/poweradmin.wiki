@@ -1,6 +1,6 @@
 ## UI
 * Use Twitter Bootstrap or other framework
-* #100 - Reminder: Implement on-the-fly search within the new Design
+* #100 - Reminder: Implement on-the-fly search / search from every page within the new Design
 * Only important DNS record types should be selectable
 
 ## Core
