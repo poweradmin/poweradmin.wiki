@@ -18,6 +18,7 @@ _Implemented possibility to select charset for mysql/pgsql at installation-proce
 ## Installer
 * Add system check page to installer (if all modules are installed - gettext, mcrypt, session and etc)
 _Already implemented in new installer_
+* Display progress bar during execution of SQL queries
 
 ## Other
 * Take part in Google Summer of Code (maybe next year?)
