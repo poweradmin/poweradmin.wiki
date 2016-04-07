@@ -6,4 +6,5 @@
  * [[v2.1.5]]
 * [[Configuration file]]
 * [[DNSSEC]]
+* [[FAQ|Frequently Asked Questions]]
 * [[Upgrading]]
