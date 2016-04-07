@@ -21,4 +21,4 @@ _Already implemented in new installer_
 * Display progress bar during execution of SQL queries
 
 ## Other
-* Take part in Google Summer of Code (maybe next year?)
+* Take part in Google Summer of Code (maybe next year?) - +1 @SebTM
