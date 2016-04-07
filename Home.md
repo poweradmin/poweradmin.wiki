@@ -1,19 +1,7 @@
-![logo](http://www.poweradmin.org/logo.png)
+# Welcome to the documentation of Poweradmin! #
 
-**Welcome to the Poweradmin wiki!**
+## Current Development-Version ##
+[[2.1.8]]
 
-### Development
-
-* [[2.1.8]]
-
-### Current release
-
-* [[2.1.7]]
-
-### Past Releases
-* [[2.1.6]]
-* [[2.1.5]]
-
-### Testing
-
-[poweradmin-tests](https://github.com/poweradmin/poweradmin-tests)
+## Latest Stable-Version ##
+[[2.1.7]]
