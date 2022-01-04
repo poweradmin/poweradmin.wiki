@@ -1,4 +1,4 @@
 # Welcome to the documentation of Poweradmin! #
 
 ## Latest Stable-Version ##
-[[v2.1.ū]]
+[[v2.1.8]]
