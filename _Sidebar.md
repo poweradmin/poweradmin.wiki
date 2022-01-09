@@ -9,3 +9,5 @@
 * [[DNSSEC]]
 * [[FAQ|Frequently Asked Questions]]
 * [[Upgrading]]
+* [[SQLite]]
+* [[UI Styles]]
