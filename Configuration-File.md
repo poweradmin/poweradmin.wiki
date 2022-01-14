@@ -25,7 +25,7 @@ $db_layer | PDO | DB access layer. Possible values MDB2 or PDO | Introduced in 2
 Variable | Default value | Description | Added in version
 ---------|---------------|-------------|-----------------
 $crypto_key | p0w3r4dm1n | The key used for session data encryption | 2.1.5, renamed to $session_key in 2.1.6
-$password_encryption | "bcrypt" (2.1.8), "md5" (<2.1.8) | The type of encryption used for keeping user passwords in database. Other possible values - md5, md5salt (compatible with WHMCS) | 2.1.6
+$password_encryption | "bcrypt" (2.1.9), "md5" (<2.1.9) | The type of encryption used for keeping user passwords in database. Other possible values - md5, md5salt (compatible with WHMCS) | 2.1.6
 $password_encryption_cost | 12 | The algorithmic cost (needed for bcrypt) | 2.1.8
 $session_key | p0w3r4dm1n | The key used for session data encryption | 2.1.6
 
