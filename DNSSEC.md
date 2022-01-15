@@ -7,7 +7,7 @@ To enable it set `$pdnssec_use=true` in your configuration file (`inc/config.ing
 There is requirement for external [pdnsutil](https://doc.powerdns.com/authoritative/dnssec/pdnsutil.html) utility which path ($pdnssec_command) by default is /usr/bin/pdnsutil.
 
 **The pdnsutil application uses pdns.conf file, which must be accessible by www user.**
-For example on Ubuntu for that there is www-data user and in order to be able to run pdnsutil you need:
+For example on Ubuntu, there is the www-data user, and to run pdnsutil you need the following:
 1. `adduser www-data root`
 2. `chmod 640 /etc/powerdns/pdns.conf`
 
