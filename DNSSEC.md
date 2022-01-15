@@ -6,7 +6,12 @@
 To enable it set `$pdnssec_use=true` in your configuration file (`inc/config.ing.php`).
 There is requirement for external [pdnsutil](https://doc.powerdns.com/authoritative/dnssec/pdnsutil.html) utility which path ($pdnssec_command) by default is /usr/bin/pdnsutil.
 
-**Note:** recommend version of PowerDNS for DNSSEC >= 4.x.x
+**The pdnsutil application uses pdns.conf file, which must be accessible by www user.**
+For example on Ubuntu for that there is www-data user and in order to be able to run pdnsutil you need:
+1. `adduser www-data root`
+2. `chmod 640 /etc/powerdns/pdns.conf`
+
+**Note:** recommend version of PowerDNS for DNSSEC >= 4.x.x (Poweradmin 2.1.9)
 
 ### Related RFCs
 Core specifications:
