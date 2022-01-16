@@ -67,6 +67,7 @@ $syslog_facility | LOG_USER | Specifies what  type of program is logging the mes
 Variable | Default value | Description | Added in version
 ---------|---------------|-------------|-----------------
 $pdnssec_use | false | Enable (true) or disable (false) DNSSEC support | 2.1.7
+$pdnssec_debug | false | Enable debug for DNSSEC operations | 2.1.9  
 $pdnssec_command | /usr/bin/pdnssec | Full path to pdnssec utility | 2.1.7
 
 **LDAP settings**
