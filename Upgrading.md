@@ -1,0 +1,1 @@
+If you are upgrading from an older version, make sure you read the release notes for the version you want to upgrade to (and any intermediate version). If you don't, you will possibly end up with a nonworking Poweradmin - though it unlikely data has been crippled.
