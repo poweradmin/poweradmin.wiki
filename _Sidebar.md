@@ -4,6 +4,7 @@
 * [[InnoDB Migration]]
 * [[SQLite]]
 * [[UI Styles]]
+* [[Upgrading]]
 * Release Notes
   * [[v2.1.8]]
   * [[v2.1.7]]
