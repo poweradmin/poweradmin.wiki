@@ -20,16 +20,18 @@ Create a new user using the previous template:
 
 ![](https://poweradmin.org/screenshots/dynamic_update2.png)
 
-Log in as a new user
+Log in as a new user:
 1. Select `Add master zone`
 2. Provide domain name
 3. Go to the created zone
 4. Add a record that will be dynamically updated
 
 ![](https://poweradmin.org/screenshots/dynamic_update3.png)
+
 ![](https://poweradmin.org/screenshots/dynamic_update4.png)
 
-Update dynamic DNS client
+Update dynamic DNS client:
+
 ![](https://poweradmin.org/screenshots/dynamic_update5.png)
 
 Then run it:
@@ -39,6 +41,7 @@ chmod 755 dynamic_dns_client.pl
 ```
 
 Alternatively, you can create a client that sends username and password with basic authentication
+
 ![](https://poweradmin.org/screenshots/dynamic_update6.png)
 
 
