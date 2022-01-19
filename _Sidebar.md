@@ -1,10 +1,4 @@
 * [[Home]]
-* [[Configuration file]]
-* [[DNSSEC]]
-* [[InnoDB Migration]]
-* [[SQLite]]
-* [[UI Styles]]
-* [[Upgrading]]
 * Release Notes
   * [[v2.x.x]]
   * [[v2.1.8]]
