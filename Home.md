@@ -14,3 +14,8 @@ Poweradmin is released under a GPL license.
 * [[SQLite]]
 * [[UI Styles]]
 * [[Upgrading]]
+* [[Feature-list]]
+* [[Installation]]
+* [[Mailinglists]]
+* [[Project Ideas]]
+* [[User management]]
