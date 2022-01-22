@@ -25,5 +25,8 @@ $ldap_proto = 3;
 ## Adding the user to PowerAdmin
 Add a user to Poweradmin:
 
+![](https://www.poweradmin.org/screenshots/pwa_ldap.png)
+
 The same user should exist in the LDAP schema:
 
+![](https://www.poweradmin.org/screenshots/openldap.png)
