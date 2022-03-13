@@ -34,7 +34,8 @@ $session_key | p0w3r4dm1n | The key used for session data encryption | 2.1.6
 Variable | Default value | Description | Added in version
 ---------|---------------|-------------|-----------------
 $iface_lang | en_EN | The language for the interface. Currently 'en_EN', 'de_DE', 'ja_JA', 'nl_NL', 'pl_PL' and 'ru_RU' are supported. |
-$iface_style | example | The CSS template to use as skin of web interface. See "style/" directory. | 	
+$iface_style | example | The CSS template to use as skin of web interface. See "style/" directory. |
+$iface_templates | templates | The HTML templates to use for web interface. See "templates/" directory. | 2.2.3
 $iface_rowamount | 50 | The maximum number of rows that should be shown (usefull if you have a large number of zones or records). | 
 $iface_expire | 1800 | Session time-out in seconds. After this timeout, you are automagically logged out. | 	
 $iface_zonelist_serial | false | Enable (true) or disable (false) display of zone's serial in the zone listing. |
@@ -50,6 +51,8 @@ Variable | Default value | Description | Added in version
 $dns_hostmaster | no default | The default emailaddress to use for the RP in the SOA record. For example: 'hostmaster.example.net'. |
 $dns_ns1 | no default | The default primary nameserver. | 	
 $dns_ns2 | no default | The default secondary nameserver. |  	
+$dns_ns3 | no default | The third secondary nameserver. |  	
+$dns_ns4 | no default | The fourth secondary nameserver. |  	
 $dns_ttl | 86400 | The default TTL for records (in seconds of course). | 	
 $dns_fancy | false | Enable  fancy records (true) or not (false). | As of PowerDNS Authoritative Server 3.0, fancy records are no longer supported! This variable was removed in 2.2.2
 $dns_strict_tld_check | true | If enabled (true), allow  official TLD's only. | 
