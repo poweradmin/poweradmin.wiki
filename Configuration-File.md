@@ -40,6 +40,7 @@ $iface_expire | 1800 | Session time-out in seconds. After this timeout, you are 
 $iface_zonelist_serial | false | Enable (true) or disable (false) display of zone's serial in the zone listing. |
 $iface_title | Poweradmin | The title which is showed in header | 2.1.5
 iface_add_reverse_record | true | Displays a checkbox for adding a reverse record | 2.1.7
+iface_zone_type_default | MASTER | Default zone type when creating new zones | 2.1.9
 $timezone | UTC | Set timezone (for php 5.1.0+).  List of supported timezones. | 
 
 **DNS settings**
@@ -69,7 +70,7 @@ Variable | Default value | Description | Added in version
 ---------|---------------|-------------|-----------------
 $pdnssec_use | false | Enable (true) or disable (false) DNSSEC support | 2.1.7
 $pdnssec_debug | false | Enable debug for DNSSEC operations | 2.1.9  
-$pdnssec_command | /usr/bin/pdnssec | Full path to pdnssec utility | 2.1.7
+$pdnssec_command | /usr/bin/pdnsutil | Full path to pdnsutil utility | 2.1.7
 
 **LDAP settings**
 
