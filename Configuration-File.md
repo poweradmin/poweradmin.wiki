@@ -42,6 +42,7 @@ $iface_zonelist_serial | false | Enable (true) or disable (false) display of zon
 $iface_title | Poweradmin | The title which is showed in header | 2.1.5
 iface_add_reverse_record | true | Displays a checkbox for adding a reverse record | 2.1.7
 iface_zone_type_default | MASTER | Default zone type when creating new zones | 2.1.9
+iface_zone_comments | true | Show or hide zone comments | 2.2.3
 $timezone | UTC | Set timezone (for php 5.1.0+).  List of supported timezones. | 
 
 **DNS settings**
@@ -53,7 +54,8 @@ $dns_ns1 | no default | The default primary nameserver. |
 $dns_ns2 | no default | The default secondary nameserver. |  	
 $dns_ns3 | no default | The third secondary nameserver. |  	
 $dns_ns4 | no default | The fourth secondary nameserver. |  	
-$dns_ttl | 86400 | The default TTL for records (in seconds of course). | 	
+$dns_ttl | 86400 | The default TTL for records (in seconds of course). |
+$dns_soa | 28800 7200 604800 86400 | SOA settings for refresh, retry, expire and minimum | 2.2.3
 $dns_fancy | false | Enable  fancy records (true) or not (false). | As of PowerDNS Authoritative Server 3.0, fancy records are no longer supported! This variable was removed in 2.2.2
 $dns_strict_tld_check | true | If enabled (true), allow  official TLD's only. | 
 $dns_top_level_tld_check | false | Don't allow to create top level TLDs | 2.1.7
