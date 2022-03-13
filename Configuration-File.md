@@ -79,8 +79,8 @@ Variable | Default value | Description | Added in version
 $ldap_use | false | Authenticate against directory service (LDAP/Active Directory) | 2.1.7
 $ldap_debug | false | Enable debug for LDAP connection | 2.1.7
 $ldap_uri | ldap://domaincontroller.example.com | LDAP URI | 2.1.7
-$ldap_basedn | OU=Users,DC=example,DC=com | The top level of the LDAP directory tree | 2.1.7
-$ldap_binddn | GROUP\lookupuser | LDAP user | 2.1.7
+$ldap_basedn | ou=users,dc=example,dc=com | The top level of the LDAP directory tree | 2.1.7
+$ldap_binddn | cn=admin,dc=example,dc=com | LDAP user | 2.1.7
 $ldap_bindpw | some_password | password for LDAP user | 2.1.7
-$ldap_user_attribute | sAMAccountName | username attribute used in LDAP search filter | 2.1.7
+$ldap_user_attribute | uid | username attribute used in LDAP search filter | 2.1.7
 $ldap_proto | 3 | LDAP protocol version | 2.1.7
