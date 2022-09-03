@@ -1,11 +1,7 @@
+**Note:** As a result of the migration to bootstrap, styling is currently limited.
+
 The look of the interface can be changed via the $iface_style configuration variable.
-Possible values: example, modern, punk
+Possible values: ignite
 
-# Default (example)
-![Default style](https://www.poweradmin.org/screenshots/example.png)
-
-# Modern
-![Modern style](https://www.poweradmin.org/screenshots/modern.png)
-
-# Punk
-![Punk style](https://www.poweradmin.org/screenshots/punk.png)
+# Light theme (ignite)
+![Default style](https://www.poweradmin.org/screenshots/ignite_zone_list.png)
