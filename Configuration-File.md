@@ -57,7 +57,7 @@ $dns_ns4 | no default | The fourth secondary nameserver. |
 $dns_ttl | 86400 | The default TTL for records (in seconds of course). |
 $dns_soa | 28800 7200 604800 86400 | SOA settings for refresh, retry, expire and minimum | 2.2.3
 $dns_fancy | false | Enable  fancy records (true) or not (false). | As of PowerDNS Authoritative Server 3.0, fancy records are no longer supported! This variable was removed in 2.2.2
-$dns_strict_tld_check | true | If enabled (true), allow  official TLD's only. | 
+$dns_strict_tld_check | false | If enabled (true), allow  official TLD's only. | 
 $dns_top_level_tld_check | false | Don't allow to create top level TLDs | 2.1.7
 $dns_third_level_check | false | Don't allow to create third level domains | 2.1.7
 
