@@ -65,9 +65,10 @@ $dns_third_level_check | false | Don't allow to create third level domains | 2.1
 
 Variable | Default value | Description | Added in version
 ---------|---------------|-------------|-----------------
-$syslog_use | false | Enable (true) or disable (false) logging of authentication attempts to syslog | 2.1.6
+$syslog_use | false | Enable (true) or disable (false) logging of authentication attempts and other operations to syslog | 2.1.6
 $syslog_ident | poweradmin | Specifies program name which is added to syslog message | 2.1.6
 $syslog_facility | LOG_USER | Specifies what  type of program is logging the message | 2.1.6
+$dblog_use | false | Enable (true) or disable (false) logging to database | 3.2.0
 
 **DNSSEC**
 
