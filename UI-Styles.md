@@ -6,5 +6,5 @@ Possible values: ignite
 # Light theme (ignite)
 ![Default style](https://www.poweradmin.org/screenshots/ignite_zone_list.png)
 
-# Dark theme (ignite)
+# Dark theme (spark)
 ![Dark style](https://www.poweradmin.org/screenshots/spark_zone_list.png)
