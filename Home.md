@@ -16,7 +16,6 @@ Poweradmin is released under a GPL license.
 * [[Upgrading]]
 * [[Feature-list]]
 * [[Installation]]
-* [[Mailinglists]]
 * [[LDAP-support]]
 * [[Project Ideas]]
 * [[User management]]
