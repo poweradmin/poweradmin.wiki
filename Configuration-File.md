@@ -36,7 +36,7 @@ Variable | Default value | Description | Added in version
 $iface_lang | en_EN | The language for the interface. Currently 'en_EN', 'de_DE', 'ja_JA', 'nl_NL', 'pl_PL' and 'ru_RU' are supported. |
 $iface_style | example | The CSS template to use as skin of web interface. See "style/" directory. |
 $iface_templates | templates | The HTML templates to use for web interface. See "templates/" directory. | 2.2.3
-$iface_rowamount | 50 | The maximum number of rows that should be shown (usefull if you have a large number of zones or records). | 
+$iface_rowamount | 10 | The maximum number of rows that should be shown (usefull if you have a large number of zones or records). | 
 $iface_expire | 1800 | Session time-out in seconds. After this timeout, you are automagically logged out. | 	
 $iface_zonelist_serial | false | Enable (true) or disable (false) display of zone's serial in the zone listing. |
 $iface_title | Poweradmin | The title which is showed in header | 2.1.5
