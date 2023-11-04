@@ -23,8 +23,8 @@ $db_layer | PDO | DB access layer. Possible values MDB2 or PDO | Introduced in 2
 **API settings**
 Variable | Default value | Description | Added in version
 ---------|---------------|-------------|-----------------
-$pdns_api_url | no default | The url to connect to for access to PowerDNS API. | 3.7.0 |
-$pdns_api_key  | no default | The api key used to connect to PowerDNS API. | 3.7.0 |
+$pdns_api_url | no default | The endpoint for establishing a connection to the PowerDNS API. | 3.7.0 |
+$pdns_api_key  | no default | The authentication key required for establishing a connection with the PowerDNS API. | 3.7.0 |
 
 **Security settings**
 
