@@ -20,6 +20,12 @@ $db_file | no default | Used only for SQLite, provide full path to database file
 $db_debug | false | Show all executed SQL queries (if true) | 2.1.6
 $db_layer | PDO | DB access layer. Possible values MDB2 or PDO | Introduced in 2.1.6, removed in 2.1.8
 
+**API settings**
+Variable | Default value | Description | Added in version
+---------|---------------|-------------|-----------------
+$pdns_api_url | no default | The url to connect to for access to PowerDNS API. | 3.7.0 |
+$pdns_api_key  | no default | The api key used to connect to PowerDNS API. | 3.7.0 |
+
 **Security settings**
 
 Variable | Default value | Description | Added in version
