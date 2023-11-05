@@ -13,6 +13,7 @@ Poweradmin is released under a GPL license.
 * [[InnoDB Migration]]
 * [[SQLite]]
 * [[UI Styles]]
+* [[Header and footer customization]]
 * [[Upgrading]]
 * [[Feature-list]]
 * [[LDAP-support]]
