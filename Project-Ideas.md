@@ -5,7 +5,7 @@
 
 ## Core
 * Usage of PowerDNS Rest-API
-* DNSSEC via API and not system/exec call
+* ~~DNSSEC via API and not system/exec call~~
 
 ## Database
 * Add support of charset and collation selection for other database (currently implemented only for MySQL)
