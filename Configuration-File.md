@@ -46,9 +46,9 @@ $iface_rowamount | 10 | The maximum number of rows that should be shown (usefull
 $iface_expire | 1800 | Session time-out in seconds. After this timeout, you are automagically logged out. | 	
 $iface_zonelist_serial | false | Enable (true) or disable (false) display of zone's serial in the zone listing. |
 $iface_title | Poweradmin | The title which is showed in header | 2.1.5
-iface_add_reverse_record | true | Displays a checkbox for adding a reverse record | 2.1.7
-iface_zone_type_default | MASTER | Default zone type when creating new zones | 2.1.9
-iface_zone_comments | true | Show or hide zone comments | 2.2.3
+$iface_add_reverse_record | true | Displays a checkbox for adding a reverse record | 2.1.7
+$iface_zone_type_default | MASTER | Default zone type when creating new zones | 2.1.9
+$iface_zone_comments | true | Show or hide zone comments | 2.2.3
 $timezone | UTC | Set timezone (for php 5.1.0+).  List of supported timezones. | 
 
 **DNS settings**
