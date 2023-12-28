@@ -7,11 +7,9 @@ There are scripts in Poweradmin that enable you to do dynamic DNS updates.
 * dynamic_dns_client.pl - Perl script for updating IP address (client side)
 
 Create the user template:
-1. Go to `User administration`
-2. Select `Edit permission template`
-3. Then `Add permission template`
-4. Give a meaningful name (for example dynamic) and description (For DNS updates)
-5. Select permissions (`zone_master_add`, `zone_content_view_own` and `zone_content_edit_own`)
+1. Choose `Add permission template` from the top `Users` menu 
+2. Give a meaningful name (for example dynamic) and description (For DNS updates)
+3. Select permissions (`zone_master_add`, `zone_content_view_own` and `zone_content_edit_own`)
 
 ![](https://poweradmin.org/screenshots/dynamic_update1.png)
 
