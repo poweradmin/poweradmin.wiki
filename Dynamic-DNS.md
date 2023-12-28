@@ -22,12 +22,12 @@ Create a new user using the previous template:
 Log in as a new user:
 1. Select `Add master zone`
 2. Provide domain name
-3. Go to the created zone
-4. Add a record that will be dynamically updated
+3. Go to the zone you created
+4. Add a record that will be updated dynamically
 
-![](https://poweradmin.org/screenshots/dynamic_update3.png)
+![](https://poweradmin.org/screenshots/dynamic_update_n03.png)
 
-![](https://poweradmin.org/screenshots/dynamic_update4.png)
+![](https://poweradmin.org/screenshots/dynamic_update_n04.png)
 
 Update dynamic DNS client:
 
