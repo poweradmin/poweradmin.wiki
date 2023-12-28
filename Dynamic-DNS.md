@@ -11,13 +11,13 @@ Create the user template:
 2. Give a meaningful name (for example dynamic) and description (For DNS updates)
 3. Select permissions (`zone_master_add`, `zone_content_view_own` and `zone_content_edit_own`)
 
-![](https://poweradmin.org/screenshots/dynamic_update_new01.png)
+![](https://poweradmin.org/screenshots/dynamic_update_n01.png)
 
 Create a new user using the previous template:
 1. Choose `Add user` from the top `Users` menu
 2. Provide user details, user previous template
 
-![](https://poweradmin.org/screenshots/dynamic_update_new02.png){:width="200px"}
+![](https://poweradmin.org/screenshots/dynamic_update_n02.png)
 
 Log in as a new user:
 1. Select `Add master zone`
