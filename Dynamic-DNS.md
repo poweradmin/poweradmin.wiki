@@ -29,14 +29,14 @@ Log in as a new user:
 
 ![](https://poweradmin.org/screenshots/dynamic_update_n04.png)
 
-Update dynamic DNS client:
+Update dynamic DNS client. Depending on your preference, you can use Shell, Perl, or Python script
 
 ![](https://poweradmin.org/screenshots/dynamic_update5.png)
 
 Then run it:
 ```
-chmod 755 dynamic_dns_client.pl
-./dynamic_dns_client.pl
+chmod 755 dynamic_dns_client.sh
+./dynamic_dns_client.sh
 ```
 
 Alternatively, you can create a client that sends username and password with basic authentication
