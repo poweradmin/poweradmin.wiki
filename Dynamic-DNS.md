@@ -11,7 +11,7 @@ Create the user template:
 2. Give a meaningful name (for example dynamic) and description (For DNS updates)
 3. Select permissions (`zone_master_add`, `zone_content_view_own` and `zone_content_edit_own`)
 
-![](https://poweradmin.org/screenshots/dynamic_update1.png)
+![](https://poweradmin.org/screenshots/dynamic_update_new01.png)
 
 Create a new user using the previous template:
 1. Go to `User administration
