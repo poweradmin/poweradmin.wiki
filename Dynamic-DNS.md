@@ -14,9 +14,8 @@ Create the user template:
 ![](https://poweradmin.org/screenshots/dynamic_update_new01.png)
 
 Create a new user using the previous template:
-1. Go to `User administration
-2. Select `Add user`
-3. Provide user details, user previous template
+1. Choose `Add user` from the top `Users` menu
+2. Provide user details, user previous template
 
 ![](https://poweradmin.org/screenshots/dynamic_update2.png)
 
