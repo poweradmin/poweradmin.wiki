@@ -17,7 +17,7 @@ Create a new user using the previous template:
 1. Choose `Add user` from the top `Users` menu
 2. Provide user details, user previous template
 
-![](https://poweradmin.org/screenshots/dynamic_update_new02.png)
+![](https://poweradmin.org/screenshots/dynamic_update_new02.png | width=100)
 
 Log in as a new user:
 1. Select `Add master zone`
