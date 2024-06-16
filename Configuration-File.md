@@ -39,7 +39,8 @@ $session_key | p0w3r4dm1n | The key used for session data encryption | 2.1.6
 
 Variable | Default value | Description | Added in version
 ---------|---------------|-------------|-----------------
-$iface_lang | en_EN | The language for the interface. Currently 'en_EN', 'de_DE', 'ja_JA', 'nl_NL', 'pl_PL' and 'ru_RU' are supported. |
+$iface_lang | en_EN | The language for the interface. |
+$iface_enabled_languages | cs_CZ,de_DE,en_EN,fr_FR,ja_JP,lt_LT,nb_NO,nl_NL,pl_PL,ru_RU,tr_TR,zh_CN | Languages enabled in the interface. | 3.8.0
 $iface_style | example | The CSS template to use as skin of web interface. See "style/" directory. |
 $iface_templates | templates | The HTML templates to use for web interface. See "templates/" directory. | 2.2.3
 $iface_rowamount | 10 | The maximum number of rows that should be shown (usefull if you have a large number of zones or records). | 
