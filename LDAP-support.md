@@ -3,7 +3,7 @@ LDAP configuration varies depending on the software you use.
 ## OpenLDAP
 ```
 $ldap_use = true;
-$ldap_uri = 'ldap://ldap.poweradmin.org'; // Hostname, port number not required
+$ldap_uri = 'ldap://domaincontroller.example.com'; // Hostname, port number not required, use ldaps:// for SSL
 $ldap_basedn = 'cn=users,dc=poweradmin,dc=org'; // The place where all users are stored
 $ldap_binddn = 'cn=admin,dc=poweradmin,dc=org'; // Full DN of user which can do lookups
 $ldap_bindpw = 'password'; // user password
