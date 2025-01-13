@@ -9,7 +9,7 @@ There are scripts in Poweradmin that enable you to do dynamic DNS updates.
 Create the user template:
 1. Choose `Add permission template` from the top `Users` menu 
 2. Give a meaningful name (for example dynamic) and description (For DNS updates)
-3. Select permissions (`zone_master_add`, `zone_content_view_own` and `zone_content_edit_own`)
+3. Select permissions (`zone_master_add`, `zone_content_view_own` and `zone_content_edit_own` or `zone_content_edit_own_as_client` or `zone_content_edit_others`)
 
 ![](https://poweradmin.org/screenshots/dynamic_update_01.png)
 
