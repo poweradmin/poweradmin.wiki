@@ -67,6 +67,7 @@ $dns_fancy | false | Enable  fancy records (true) or not (false). | As of PowerD
 $dns_strict_tld_check | false | If enabled (true), allow  official TLD's only. | 
 $dns_top_level_tld_check | false | Don't allow to create top level TLDs | 2.1.7
 $dns_third_level_check | false | Don't allow to create third level domains | 2.1.7
+$dns_txt_auto_quote | false | Automatically quote TXT records | 3.9.2
 
 **Logging**
 
