@@ -1,6 +1,6 @@
 ## Usage
 
-With any new installation the file `inc/config-defaults.inc.php` is distributed. You should not edit this file. If you do, it is very likely your changes will be overwritten with an upgrade. Instead, create the file "inc/config.inc.php" and set the variables you want to set there. Your changes will overwrite the defaults provided by us. This way, we are able to add new configuration options, including a good working default, without immediately breaking your configuration or requiring manual intervention.
+With any new installation the file `inc/config-defaults.inc.php` is distributed. You should not edit this file. If you do, it is very likely your changes will be overwritten with an upgrade. Instead, create the file "inc/config.inc.php" and set the variables you want to set there. Your changes will overwrite the defaults provided by us. This way, we are able to add new configuration options, including a good working default, without immediatelly breaking your configuration or requiring manual intervention.
 
 ## Variables
 
@@ -40,7 +40,7 @@ $password_encryption_cost | 12 | The algorithmic cost (needed for bcrypt) | 2.1.
 Variable | Default value | Description | Added in version
 ---------|---------------|-------------|-----------------
 $iface_lang | en_EN | The language for the interface. |
-$iface_enabled_languages | cs_CZ,de_DE,en_EN,fr_FR,it_IT,ja_JP,lt_LT,nb_NO,nl_NL,pl_PL,ru_RU,tr_TR,zh_CN | Languages enabled in the interface. | 3.8.0
+$iface_enabled_languages | multiple* | Languages enabled in the interface. | 3.8.0
 $iface_style | ignite | The CSS template to use as skin of web interface. See "style/" directory. If you want a dark theme, use 'spark'. |
 $iface_templates | templates | The HTML templates to use for web interface. See "templates/" directory. | 2.2.3
 $iface_rowamount | 10 | The maximum number of rows that should be shown (usefull if you have a large number of zones or records). | 
@@ -59,6 +59,8 @@ $iface_edit_show_id | true | Show or hide record ID in edit form |
 $iface_edit_add_record_top | false | Add new record fields on top of the list |
 $iface_edit_save_changes_top | false | Save changes button on top of the list |
 $iface_migrations_show | false | Show or hide migrations in the menu (experimental) |
+
+\* Default enabled languages: cs_CZ, de_DE, en_EN, fr_FR, it_IT, ja_JP, lt_LT, nb_NO, nl_NL, pl_PL, ru_RU, tr_TR, zh_CN
 
 **DNS settings**
 
