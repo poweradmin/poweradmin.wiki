@@ -19,7 +19,7 @@ $db_type | no default | The type of the database of PowerDNS. Poweradmin current
 $db_charset | no default | The charset set which is used for communication with database (for example - 'utf8' for MySQL) | 2.1.8
 $db_file | no default | Used only for SQLite, provide full path to database file | 2.1.6
 $db_debug | false | Show all executed SQL queries (if true) | 2.1.6
-$pdns_db_name | powerdns | Used for a separate database for PowerDNS (experimental feature) |
+$pdns_db_name | powerdns | Used for a separate database for PowerDNS (experimental feature) | 3.8.0
 
 **API settings**
 Variable | Default value | Description | Added in version
@@ -52,12 +52,12 @@ $iface_add_reverse_record | true | Displays a checkbox for adding a reverse reco
 $iface_add_domain_record | true | Displays a checkbox for adding an A/AAAA record from the reverse zone view |
 $iface_zone_type_default | MASTER | Default zone type when creating new zones | 2.1.9
 $iface_zone_comments | true | Show or hide zone comments | 2.2.3
-$iface_record_comments | false | Show or hide record comments |
-$iface_index | cards | Interface display mode (cards or list) |
-$iface_search_group_records | false | Group records by name and content in search results |
-$iface_edit_show_id | true | Show or hide record ID in edit form |
-$iface_edit_add_record_top | false | Add new record fields on top of the list |
-$iface_edit_save_changes_top | false | Save changes button on top of the list |
+$iface_record_comments | false | Show or hide record comments | 3.9.0
+$iface_index | cards | Interface display mode (cards or list) | 3.2.0
+$iface_search_group_records | false | Group records by name and content in search results | 3.8.0
+$iface_edit_show_id | true | Show or hide record ID in edit form | 3.9.0
+$iface_edit_add_record_top | false | Add new record fields on top of the list | 3.9.0
+$iface_edit_save_changes_top | false | Save changes button on top of the list | 3.9.0
 $iface_migrations_show | false | Show or hide migrations in the menu (experimental) |
 
 \* Default enabled languages: cs_CZ, de_DE, en_EN, fr_FR, it_IT, ja_JP, lt_LT, nb_NO, nl_NL, pl_PL, ru_RU, tr_TR, zh_CN
@@ -88,8 +88,8 @@ $timezone | UTC | Set timezone (for php 5.1.0+). See http://www.php.net/manual/e
 
 Variable | Default value | Description | Added in version
 ---------|---------------|-------------|-----------------
-$logger_type | null | Logger type (null, native) |
-$logger_level | info | Logging level (debug, info, notice, warning, error, critical, alert, emergency) |
+$logger_type | null | Logger type (null, native) | 3.9.0
+$logger_level | info | Logging level (debug, info, notice, warning, error, critical, alert, emergency) | 3.9.0
 $syslog_use | false | Enable (true) or disable (false) logging of authentication attempts and other operations to syslog | 2.1.6
 $syslog_ident | poweradmin | Specifies program name which is added to syslog message | 2.1.6
 $syslog_facility | LOG_USER | Specifies what type of program is logging the message | 2.1.6
@@ -131,6 +131,6 @@ Variable | Default value | Description | Added in version
 ---------|---------------|-------------|-----------------
 $display_stats | false | Displays the memory consumption and execution time of an application |
 $experimental_edit_conflict_resolution | last_writer_wins | Controls how concurrent updates are handled (last_writer_wins, only_latest_version, 3_way_merge) |
-$login_token_validation | true | Enable or disable login token validation |
-$global_token_validation | true | Enable or disable global token validation |
-$record_comments_sync | false | Enable bidirectional comment synchronization between A and PTR records |
+$login_token_validation | true | Enable or disable login token validation | 3.9.0
+$global_token_validation | true | Enable or disable global token validation | 3.9.0
+$record_comments_sync | false | Enable bidirectional comment synchronization between A and PTR records | 3.9.0
