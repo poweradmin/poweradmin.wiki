@@ -11,13 +11,13 @@ Create the user template:
 2. Give a meaningful name (for example dynamic) and description (For DNS updates)
 3. Select permissions (`zone_master_add`, `zone_content_view_own` and `zone_content_edit_own` or `zone_content_edit_own_as_client` or `zone_content_edit_others`)
 
-![](https://poweradmin.org/screenshots/dynamic_update_01.png)
+![](https://docs.poweradmin.org/screenshots/dynamic_update_01.png)
 
 Create a new user using the previous template:
 1. Choose `Add user` from the top `Users` menu
 2. Provide user details, user previous template
 
-![](https://poweradmin.org/screenshots/dynamic_update_02.png)
+![](https://docs.poweradmin.org/screenshots/dynamic_update_02.png)
 
 Log in as a new user:
 1. Select `Add master zone`
@@ -25,13 +25,13 @@ Log in as a new user:
 3. Go to the zone you created
 4. Add a record that will be updated dynamically
 
-![](https://poweradmin.org/screenshots/dynamic_update_03.png)
+![](https://docs.poweradmin.org/screenshots/dynamic_update_03.png)
 
-![](https://poweradmin.org/screenshots/dynamic_update_04.png)
+![](https://docs.poweradmin.org/screenshots/dynamic_update_04.png)
 
 Update dynamic DNS client. Depending on your preference, you can use Shell, Perl, or Python script
 
-![](https://poweradmin.org/screenshots/dynamic_update5.png)
+![](https://docs.poweradmin.org/screenshots/dynamic_update05.png)
 
 Then run it:
 ```
@@ -41,6 +41,6 @@ chmod 755 dynamic_dns_client.sh
 
 Alternatively, you can create a client that sends username and password with basic authentication
 
-![](https://poweradmin.org/screenshots/dynamic_update6.png)
+![](https://docs.poweradmin.org/screenshots/dynamic_update06.png)
 
 
