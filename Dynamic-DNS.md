@@ -2,9 +2,9 @@ There are scripts in Poweradmin that enable you to do dynamic DNS updates.
 
 * dynamic_update.php - Script for updating IP address (server side)
 * addons/clientip.php - provides your public IP address for dynamic DNS client (server side)
-* dynamic_dns_client.sh - Bash script for updating IP address (client side)
-* dynamic_dns_client.py - Python script for updating IP address (client side)
-* dynamic_dns_client.pl - Perl script for updating IP address (client side)
+* addons/dynamic_dns_client.sh - Bash script for updating IP address (client side)
+* addons/dynamic_dns_client.py - Python script for updating IP address (client side)
+* addons/dynamic_dns_client.pl - Perl script for updating IP address (client side)
 
 Create the user template:
 1. Choose `Add permission template` from the top `Users` menu 
