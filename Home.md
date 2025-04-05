@@ -3,7 +3,6 @@
 # Old information
 * [[Configuration file]]
 * [[UI Styles]]
-* [[Header and footer customization]]
 * [[LDAP-support]]
 * [[Project Ideas]]
 
@@ -16,6 +15,8 @@
 * InnoDB Migration https://github.com/poweradmin/poweradmin/blob/master/sql/InnoDB-migration.md
 * User management https://docs.poweradmin.org/user-guide/users-roles/
 * SQLite https://docs.poweradmin.org/database/sqlite/
+* Header and footer customization https://docs.poweradmin.org/configuration/ui/layout/#custom-header-and-footer
+
 
 
 
