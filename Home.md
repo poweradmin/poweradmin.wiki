@@ -2,7 +2,6 @@
 
 # Old information
 * [[Configuration file]]
-* [[Project Ideas]]
 
 # Moved documentation
 * DNSSEC https://docs.poweradmin.org/configuration/dnssec/
@@ -16,6 +15,8 @@
 * Header and footer customization https://docs.poweradmin.org/configuration/ui/layout/#custom-header-and-footer
 * UI Styles https://docs.poweradmin.org/configuration/ui/themes/
 * LDAP-support https://docs.poweradmin.org/configuration/ldap/
+* Project Ideas **Removed**
+
 
 
 
