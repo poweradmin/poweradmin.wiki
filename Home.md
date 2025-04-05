@@ -9,7 +9,6 @@ Poweradmin is released under a GPL license.
 # More information
 * [[Configuration file]]
 * [[DNSSEC]]
-* [[Dynamic-DNS]]
 * [[InnoDB Migration]]
 * [[SQLite]]
 * [[UI Styles]]
@@ -19,4 +18,7 @@ Poweradmin is released under a GPL license.
 * [[LDAP-support]]
 * [[Project Ideas]]
 * [[User management]]
-* [[Permissions]]
+
+# Moved documentation
+* [[Dynamic-DNS]] https://docs.poweradmin.org/user-guide/ddns/overview/
+* [[Permissions]] https://docs.poweradmin.org/user-guide/permissions/
