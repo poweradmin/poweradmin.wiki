@@ -7,7 +7,6 @@
 * [[Header and footer customization]]
 * [[LDAP-support]]
 * [[Project Ideas]]
-* [[User management]]
 
 # Moved documentation
 * DNSSEC https://docs.poweradmin.org/configuration/dnssec/
@@ -16,5 +15,7 @@
 * Feature-list https://docs.poweradmin.org/getting-started/features/
 * Upgrading https://docs.poweradmin.org/upgrading/
 * InnoDB Migration https://github.com/poweradmin/poweradmin/blob/master/sql/InnoDB-migration.md
+* User management https://docs.poweradmin.org/user-guide/users-roles/
+
 
 
