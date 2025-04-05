@@ -1,6 +1,6 @@
 # Improvements
 
-The current user management setup is fairly new. Because of this, some of the details may not be working as expected. If you have ideas on improving the new user management setup, be sure to discuss them on the mailinglist. These permission templates were introduced in version 2.0.0.
+These permission templates were introduced in version 2.0.0.
 
 # Basics of user management in Poweradmin
 
