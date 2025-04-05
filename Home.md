@@ -2,7 +2,6 @@
 
 # Old information
 * [[Configuration file]]
-* [[DNSSEC]]
 * [[SQLite]]
 * [[UI Styles]]
 * [[Header and footer customization]]
@@ -11,6 +10,7 @@
 * [[User management]]
 
 # Moved documentation
+* DNSSEC https://docs.poweradmin.org/configuration/dnssec/
 * Dynamic-DNS https://docs.poweradmin.org/user-guide/ddns/overview/
 * Permissions https://docs.poweradmin.org/user-guide/permissions/
 * Feature-list https://docs.poweradmin.org/getting-started/features/
