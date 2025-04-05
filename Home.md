@@ -3,7 +3,6 @@
 # Old information
 * [[Configuration file]]
 * [[DNSSEC]]
-* [[InnoDB Migration]]
 * [[SQLite]]
 * [[UI Styles]]
 * [[Header and footer customization]]
@@ -16,3 +15,6 @@
 * Permissions https://docs.poweradmin.org/user-guide/permissions/
 * Feature-list https://docs.poweradmin.org/getting-started/features/
 * Upgrading https://docs.poweradmin.org/upgrading/
+* InnoDB Migration https://github.com/poweradmin/poweradmin/blob/master/sql/InnoDB-migration.md
+
+
