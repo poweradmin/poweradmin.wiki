@@ -2,7 +2,6 @@
 
 # Old information
 * [[Configuration file]]
-* [[LDAP-support]]
 * [[Project Ideas]]
 
 # Moved documentation
@@ -16,6 +15,7 @@
 * SQLite https://docs.poweradmin.org/database/sqlite/
 * Header and footer customization https://docs.poweradmin.org/configuration/ui/layout/#custom-header-and-footer
 * UI Styles https://docs.poweradmin.org/configuration/ui/themes/
+* LDAP-support https://docs.poweradmin.org/configuration/ldap/
 
 
 
