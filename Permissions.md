@@ -1,1 +1,0 @@
-Moved to https://docs.poweradmin.org/user-guide/permissions/
