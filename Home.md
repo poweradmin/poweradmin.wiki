@@ -2,7 +2,6 @@
 
 # Old information
 * [[Configuration file]]
-* [[SQLite]]
 * [[UI Styles]]
 * [[Header and footer customization]]
 * [[LDAP-support]]
@@ -16,6 +15,7 @@
 * Upgrading https://docs.poweradmin.org/upgrading/
 * InnoDB Migration https://github.com/poweradmin/poweradmin/blob/master/sql/InnoDB-migration.md
 * User management https://docs.poweradmin.org/user-guide/users-roles/
+* SQLite https://docs.poweradmin.org/database/sqlite/
 
 
 
