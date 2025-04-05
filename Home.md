@@ -2,7 +2,7 @@
 
 # Old information
 * [[Configuration file]]
-* [[UI Styles]]
+
 * [[LDAP-support]]
 * [[Project Ideas]]
 
@@ -16,6 +16,7 @@
 * User management https://docs.poweradmin.org/user-guide/users-roles/
 * SQLite https://docs.poweradmin.org/database/sqlite/
 * Header and footer customization https://docs.poweradmin.org/configuration/ui/layout/#custom-header-and-footer
+* UI Styles https://docs.poweradmin.org/configuration/ui/themes/
 
 
 
