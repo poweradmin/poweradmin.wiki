@@ -2,7 +2,6 @@
 
 # Old information
 * [[Configuration file]]
-
 * [[LDAP-support]]
 * [[Project Ideas]]
 
