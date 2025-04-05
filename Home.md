@@ -20,5 +20,5 @@ Poweradmin is released under a GPL license.
 * [[User management]]
 
 # Moved documentation
-* [[Dynamic-DNS]] https://docs.poweradmin.org/user-guide/ddns/overview/
-* [[Permissions]] https://docs.poweradmin.org/user-guide/permissions/
+* Dynamic-DNS https://docs.poweradmin.org/user-guide/ddns/overview/
+* Permissions https://docs.poweradmin.org/user-guide/permissions/
