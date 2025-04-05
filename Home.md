@@ -7,12 +7,12 @@
 * [[SQLite]]
 * [[UI Styles]]
 * [[Header and footer customization]]
-* [[Upgrading]]
 * [[LDAP-support]]
 * [[Project Ideas]]
 * [[User management]]
 
 # Moved documentation
-* Feature-list https://docs.poweradmin.org/getting-started/features/
 * Dynamic-DNS https://docs.poweradmin.org/user-guide/ddns/overview/
 * Permissions https://docs.poweradmin.org/user-guide/permissions/
+* Feature-list https://docs.poweradmin.org/getting-started/features/
+* Upgrading https://docs.poweradmin.org/upgrading/
