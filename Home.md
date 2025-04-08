@@ -1,5 +1,3 @@
-# Welcome to the documentation of Poweradmin!
-
 # Moved documentation
 * Configuration file https://github.com/poweradmin/poweradmin/blob/master/config/settings.defaults.php
 * DNSSEC https://docs.poweradmin.org/configuration/dnssec/
